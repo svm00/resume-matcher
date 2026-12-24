@@ -1,0 +1,13 @@
+Name: Riya Sample
+riya@example.com
+
+Experience
+Backend developer, Nimbus Widgets (3 years)
+Built REST APIs in Python with FastAPI for an order system.
+Wrote PostgreSQL queries and added indexes to speed up reports.
+
+Projects
+Containerised a side project with Docker.
+
+Education
+B.Tech in Computer Science

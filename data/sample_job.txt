@@ -1,0 +1,7 @@
+Requirements:
+- 3+ years of backend development
+- Python REST APIs
+- SQL databases
+- Kubernetes in production
+- Docker in production (preferred)
+- Bachelor's degree in computer science (preferred)
